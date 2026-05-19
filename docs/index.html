@@ -184,8 +184,37 @@
             font-size: 36px;
             font-weight: 900;
             color: #000000;
+            margin-bottom: 8px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            font-size: 24px;
+            font-weight: 700;
+            opacity: 0.6;
+            margin-right: 10px;
+        }
+
+        .early-bird-price {
+            color: #0066FF;
+        }
+
+        .pricing-tier.premium .early-bird-price {
+            color: #ffffff;
+        }
+
+        .early-bird-label {
+            display: inline-block;
+            background: #FFD700;
+            color: #000000;
+            padding: 6px 10px;
             margin-bottom: 15px;
             font-family: 'Montserrat', sans-serif;
+            font-size: 12px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
         }
         
         .tier-description {
@@ -393,7 +422,8 @@
             <div class="pricing-container">
                 <a href="standard-tier.html" class="pricing-tier">
                     <div class="tier-name">Standard Tier</div>
-                    <div class="tier-price">$309</div>
+                    <div class="tier-price"><span class="old-price">$309</span><span class="early-bird-price">$259</span></div>
+                    <div class="early-bird-label">Early Bird Special - Save $50</div>
                     <div class="tier-description">
                         <ul>
                             <li>Workouts + community</li>
@@ -404,7 +434,8 @@
                 
                 <a href="premium-tier.html" class="pricing-tier premium">
                     <div class="tier-name">Premium Tier</div>
-                    <div class="tier-price">$399</div>
+                    <div class="tier-price"><span class="old-price">$399</span><span class="early-bird-price">$349</span></div>
+                    <div class="early-bird-label">Early Bird Special - Save $50</div>
                     <div class="tier-description">
                         <ul>
                             <li>Everything in Standard</li>
