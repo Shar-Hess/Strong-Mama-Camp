@@ -15,8 +15,8 @@
         
         body {
             font-family: 'Open Sans', sans-serif;
-            background: #1a1a1a;
-            padding: 40px 20px;
+            background: linear-gradient(160deg, #141414 0%, #222230 50%, #141414 100%);
+            padding: 48px 20px;
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -27,10 +27,11 @@
             background: #ffffff;
             max-width: 800px;
             width: 100%;
-            padding: 60px;
-            border-radius: 0;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            padding: 56px 64px;
+            border-radius: 2px;
+            box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
             position: relative;
+            overflow: hidden;
         }
         
         .container::before {
@@ -39,8 +40,18 @@
             top: 0;
             left: 0;
             right: 0;
-            height: 6px;
+            height: 5px;
             background: #000000;
+        }
+
+        .container::after {
+            content: '';
+            position: absolute;
+            top: 5px;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: #0066FF;
         }
         
         .header {

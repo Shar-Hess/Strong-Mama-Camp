@@ -15,8 +15,8 @@
         
         body {
             font-family: 'Open Sans', sans-serif;
-            background: #1a1a1a;
-            padding: 40px 20px;
+            background: linear-gradient(160deg, #141414 0%, #222230 50%, #141414 100%);
+            padding: 48px 20px;
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -27,10 +27,11 @@
             background: #ffffff;
             max-width: 900px;
             width: 100%;
-            padding: 60px;
-            border-radius: 0;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            padding: 56px 64px;
+            border-radius: 2px;
+            box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
             position: relative;
+            overflow: hidden;
         }
         
         .container::before {
@@ -39,8 +40,18 @@
             top: 0;
             left: 0;
             right: 0;
-            height: 6px;
+            height: 5px;
             background: #000000;
+        }
+
+        .container::after {
+            content: '';
+            position: absolute;
+            top: 5px;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: #0066FF;
         }
         
         .header {
@@ -97,14 +108,33 @@
         
         .section-title {
             font-family: 'Montserrat', sans-serif;
-            font-size: 28px;
+            font-size: 24px;
             font-weight: 800;
             color: #000000;
             margin-bottom: 20px;
             text-transform: uppercase;
-            letter-spacing: 1px;
-            border-bottom: 3px solid #000000;
-            padding-bottom: 10px;
+            letter-spacing: 2px;
+            padding-left: 18px;
+            position: relative;
+        }
+
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 2px;
+            bottom: 2px;
+            width: 4px;
+            background: #0066FF;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 48px;
+            height: 3px;
+            background: #000000;
+            margin-top: 12px;
         }
         
         .description {
@@ -137,7 +167,7 @@
             content: '✓';
             position: absolute;
             left: 0;
-            color: #000000;
+            color: #0066FF;
             font-weight: bold;
             font-size: 24px;
         }
@@ -147,6 +177,13 @@
             margin-top: 50px;
             padding: 40px;
             background: #0066FF;
+            background-image: repeating-linear-gradient(
+                -45deg,
+                transparent,
+                transparent 18px,
+                rgba(255, 255, 255, 0.04) 18px,
+                rgba(255, 255, 255, 0.04) 20px
+            );
             border-radius: 0;
             color: #ffffff;
         }
@@ -217,30 +254,26 @@
             <div class="brand-tagline">FITNESS ON YOUR TIME</div>
             <h1 class="tier-title">VIP Add-On</h1>
             <div class="tier-price">+$100</div>
-            <div class="note">(Add this to Standard or Premium Tier)</div>
+            <div class="note">(Add this to Strong Woman Camp)</div>
         </div>
         
         <div class="content-section">
             <h2 class="section-title">What's Included</h2>
             <p class="description">
-                The VIP Add-On is the ultimate upgrade for women who want the complete Strong Woman Camp experience. Add this to either Standard or Premium Tier to get exclusive perks, personalized guidance, and premium gear.
+                The VIP Add-On is an optional upgrade for women who want extra support and gear. Add this to Strong Woman Camp to get a personalized goal consult and branded swag.
             </p>
             
             <ul class="features-list">
                 <li><strong>1:1 Goal Consultation</strong> - A personalized one-on-one session to discuss your specific fitness goals, create a customized plan, and set you up for success before camp begins</li>
-                <li><strong>Customized Nutrition Plan</strong> - Receive a 3-day interchangeable meal plan tailored to your specific macro needs, preferences, and lifestyle. Mix and match meals throughout the week while hitting your nutrition targets</li>
-                <li><strong>Complete Branded Gear Package</strong> - Receive a full set of Strong Woman Camp gear including water bottle, hoodie, shirt, bag, and samples of our favorite products</li>
-                <li><strong>Early Access Perks</strong> - Get priority registration for future camps, exclusive access to special events, and first dibs on new programs</li>
-                <li><strong>Facebook Community Chat</strong> - Join our exclusive Facebook community with current and past members of Strong Woman Camp groups for ongoing support, tips, and connection</li>
+                <li><strong>Complete Branded Gear Package</strong> - Receive a full set of Strong Woman Camp gear including water bottle, shirt, bag, and samples of our favorite products</li>
             </ul>
         </div>
         
         <div class="content-section">
             <h2 class="section-title">Perfect For</h2>
             <ul class="features-list">
-                <li>Women who want the complete, premium experience</li>
-                <li>Anyone who loves exclusive gear and special perks</li>
                 <li>Women who want personalized goal-setting support</li>
+                <li>Anyone who loves exclusive gear and swag</li>
                 <li>Those ready to fully commit to their fitness journey</li>
             </ul>
         </div>
