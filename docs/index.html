@@ -558,6 +558,122 @@
             color: var(--white);
             transform: translateY(-2px);
         }
+
+        .testimonial-carousel {
+            border: 2px solid var(--black);
+            background: var(--white);
+            box-shadow: 6px 6px 0 rgba(0, 102, 255, 0.1);
+            overflow: hidden;
+        }
+
+        .testimonial-viewport {
+            overflow: hidden;
+            transition: height 0.35s ease;
+        }
+
+        .testimonial-track {
+            display: flex;
+            align-items: flex-start;
+            transition: transform 0.35s ease;
+        }
+
+        .testimonial-slide {
+            flex: 0 0 100%;
+            min-width: 100%;
+            padding: 36px 40px 28px;
+        }
+
+        .testimonial-quote {
+            font-size: 42px;
+            line-height: 1;
+            color: var(--blue);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            margin-bottom: 12px;
+        }
+
+        .testimonial-text {
+            font-size: 16px;
+            line-height: 1.75;
+            color: var(--gray-700);
+            font-weight: 600;
+        }
+
+        .testimonial-text p + p {
+            margin-top: 14px;
+        }
+
+        .testimonial-name {
+            margin-top: 22px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black);
+        }
+
+        .testimonial-controls {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 16px 20px;
+            border-top: 2px solid var(--black);
+            background: var(--gray-50);
+        }
+
+        .testimonial-nav {
+            width: 44px;
+            height: 44px;
+            border: 2px solid var(--black);
+            background: var(--white);
+            color: var(--black);
+            font-size: 22px;
+            font-weight: 800;
+            cursor: pointer;
+            line-height: 1;
+        }
+
+        .testimonial-nav:hover,
+        .testimonial-nav:focus-visible {
+            background: var(--blue);
+            border-color: var(--blue);
+            color: var(--white);
+            outline: none;
+        }
+
+        .testimonial-dots {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            flex: 1;
+        }
+
+        .testimonial-dot {
+            width: 10px;
+            height: 10px;
+            border: 2px solid var(--black);
+            background: var(--white);
+            padding: 0;
+            cursor: pointer;
+        }
+
+        .testimonial-dot.is-active {
+            background: var(--blue);
+            border-color: var(--blue);
+        }
+
+        .testimonial-count {
+            min-width: 44px;
+            text-align: right;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--gray-500);
+        }
         
         @media print {
             body {
@@ -611,6 +727,14 @@
             .contact-info {
                 flex-direction: column;
                 gap: 16px;
+            }
+
+            .testimonial-slide {
+                padding: 28px 20px 22px;
+            }
+
+            .testimonial-text {
+                font-size: 15px;
             }
         }
     </style>
@@ -706,6 +830,61 @@
                 <div class="camp-featured-footer">180 Fitness Fieldhouse &bull; Mt. Pleasant, UT</div>
             </div>
         </div>
+
+        <div class="section">
+            <h2 class="section-title">WHAT MAMAS ARE SAYING</h2>
+            <div class="testimonial-carousel" aria-roledescription="carousel" aria-label="Strong Mama Camp testimonials">
+                <div class="testimonial-viewport">
+                    <div class="testimonial-track" id="testimonialTrack">
+                        <article class="testimonial-slide" aria-hidden="false">
+                            <div class="testimonial-quote" aria-hidden="true">“</div>
+                            <blockquote class="testimonial-text">
+                                <p>I absolutely loved being part of Strong Mama Bootcamp! One of the biggest things I noticed was the change in my strength. I feel stronger and more confident in what my body is capable of doing. I loved the encouragement, support, and motivation along the way. It was a great reminder that it’s never too late to invest in yourself and make your health a priority. I think sometimes as women and moms, we get so busy taking care of everyone else that we forget to take care of ourselves. If you’re on the fence about joining, just do it! You don’t have to be perfect or know what you’re doing when you start. Just show up and give yourself the opportunity to get stronger, both physically and mentally. You won’t regret it! ❤️</p>
+                            </blockquote>
+                            <div class="testimonial-name">Alesa Fullmer</div>
+                        </article>
+                        <article class="testimonial-slide" aria-hidden="true">
+                            <div class="testimonial-quote" aria-hidden="true">“</div>
+                            <blockquote class="testimonial-text">
+                                <p>I have attended every boot camp up to this time. I work from home and was feeling a little depressed and isolated so thought I would join in order to meet others and get to know some people and it has been a great experience. I for sure feel less depressed and less lonely and have even made some connections and supports to decide on doing a body building show in August . I am 56 so I am generally one of the older ones in class but that class is challenging but not overwhelming it definitely can be for any one of any age with any physical fitness background.</p>
+                            </blockquote>
+                            <div class="testimonial-name">Rhonda Stewart</div>
+                        </article>
+                        <article class="testimonial-slide" aria-hidden="true">
+                            <div class="testimonial-quote" aria-hidden="true">“</div>
+                            <blockquote class="testimonial-text">
+                                <p>Strong Mama Bootcamp is so much more than a 6-week fitness program! It’s for women of ALL ages, not just moms, who are ready to build strength, boost their confidence, and feel amazing inside and out.</p>
+                                <p>I’m proud to say I’m a returning customer, and it’s not just because of the dramatic physical results you can achieve in just 6 weeks. It’s also because of the fun, positive, and supportive environment that Shar and Katie create. Their energy, encouragement, and dedication make every workout something to look forward to!</p>
+                                <p>If you're looking to challenge yourself, grow stronger, and gain confidence while having fun along the way, Strong Mama Bootcamp is the place to be! 💪❤️</p>
+                            </blockquote>
+                            <div class="testimonial-name">Elizabeth Tidwell</div>
+                        </article>
+                        <article class="testimonial-slide" aria-hidden="true">
+                            <div class="testimonial-quote" aria-hidden="true">“</div>
+                            <blockquote class="testimonial-text">
+                                <p>I’ve LOVED Strong Mama Bootcamp! It has such a strong community of women that are genuinely the kindest people. I had some anxiety before going my first time, but it was immediately squashed when I was immersed in the amazing atmosphere that was created to empower women and create community. I left feeling stronger than I felt possible in this stage of life, with new friends, and a confidence that got lost somewhere in motherhood. 10/10 recommend!!</p>
+                            </blockquote>
+                            <div class="testimonial-name">Erika Ence</div>
+                        </article>
+                        <article class="testimonial-slide" aria-hidden="true">
+                            <div class="testimonial-quote" aria-hidden="true">“</div>
+                            <blockquote class="testimonial-text">
+                                <p>Living with health challenges has sometimes made my world feel smaller. Joining the Strong Momma class helped me reconnect with my body, recognize my strength, and understand that I didn’t have to wait until I felt better to begin.</p>
+                                <p>I’m learning that fitness isn’t about appearance; it’s about freedom. The freedom to move, explore, ride, travel, and enjoy life as I grow older.</p>
+                                <p>I want to feel strong, capable, and alive. I’m choosing to care for myself because I deserve a life full of possibilities, not limitations.</p>
+                            </blockquote>
+                            <div class="testimonial-name">Dawn Riddle</div>
+                        </article>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="testimonial-nav" type="button" id="testimonialPrev" aria-label="Previous testimonial">‹</button>
+                    <div class="testimonial-dots" id="testimonialDots" role="tablist" aria-label="Choose a testimonial"></div>
+                    <div class="testimonial-count" id="testimonialCount">1 / 5</div>
+                    <button class="testimonial-nav" type="button" id="testimonialNext" aria-label="Next testimonial">›</button>
+                </div>
+            </div>
+        </div>
         
         <div class="cta-section">
             <div class="cta-text">Join the movement. Be a Strong Mama.</div>
@@ -727,5 +906,62 @@
             </div>
         </div>
     </div>
+    <script>
+        (function () {
+            var track = document.getElementById('testimonialTrack');
+            var viewport = track.parentElement;
+            var slides = Array.prototype.slice.call(track.querySelectorAll('.testimonial-slide'));
+            var dotsWrap = document.getElementById('testimonialDots');
+            var count = document.getElementById('testimonialCount');
+            var index = 0;
+            var startX = 0;
+
+            function syncHeight() {
+                viewport.style.height = slides[index].offsetHeight + 'px';
+            }
+
+            slides.forEach(function (_, i) {
+                var dot = document.createElement('button');
+                dot.type = 'button';
+                dot.className = 'testimonial-dot' + (i === 0 ? ' is-active' : '');
+                dot.setAttribute('aria-label', 'Show testimonial ' + (i + 1));
+                dot.addEventListener('click', function () { goTo(i); });
+                dotsWrap.appendChild(dot);
+            });
+
+            function goTo(nextIndex) {
+                index = (nextIndex + slides.length) % slides.length;
+                track.style.transform = 'translateX(-' + (index * 100) + '%)';
+                slides.forEach(function (slide, i) {
+                    slide.setAttribute('aria-hidden', i === index ? 'false' : 'true');
+                });
+                Array.prototype.forEach.call(dotsWrap.children, function (dot, i) {
+                    dot.classList.toggle('is-active', i === index);
+                });
+                count.textContent = (index + 1) + ' / ' + slides.length;
+                syncHeight();
+            }
+
+            document.getElementById('testimonialPrev').addEventListener('click', function () {
+                goTo(index - 1);
+            });
+            document.getElementById('testimonialNext').addEventListener('click', function () {
+                goTo(index + 1);
+            });
+
+            track.addEventListener('touchstart', function (event) {
+                startX = event.changedTouches[0].clientX;
+            }, { passive: true });
+
+            track.addEventListener('touchend', function (event) {
+                var delta = event.changedTouches[0].clientX - startX;
+                if (Math.abs(delta) < 40) return;
+                goTo(delta < 0 ? index + 1 : index - 1);
+            }, { passive: true });
+
+            window.addEventListener('resize', syncHeight);
+            syncHeight();
+        })();
+    </script>
 </body>
 </html>
